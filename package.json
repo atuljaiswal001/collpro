@@ -1,0 +1,12 @@
+{
+  "name": "collpro-app",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "start": "node backend/server.js",
+    "build": "npm run build --workspace=frontend"
+  }
+}
